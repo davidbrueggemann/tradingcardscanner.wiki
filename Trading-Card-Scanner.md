@@ -37,6 +37,7 @@ TBD
 
 # Lego robot pattern
 TBD
+<img src="./images/IMG_0925.jpg" width="48%" alt="Bridge">
 
 # Log book
 Protocol for progress and reminder for new wiki entries.
