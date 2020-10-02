@@ -37,16 +37,16 @@ TBD
 
 # Lego robot patterns
 ### Lego robot under construction
-<img src="./images/theBeginning.jpg" width="48%" alt="Lego robot under construction">
-<img src="./images/theBeginning2.jpg" width="48%" alt="Lego robot under construction with more progress">
+<img src="./images/theBeginning.JPG" width="48%" alt="Lego robot under construction"><br/>
+<img src="./images/theBeginning2.jpg" width="48%" alt="Lego robot under construction with more progress"><br/>
 ### First pattern of Lego robot
-<img src="./images/fristPatternUnderConstruction.jpg" width="48%" alt="First pattern of Lego robot">
-First approach to embed the card movement servo
-<img src="./images/firstapproachServo.jpg" width="48%" alt="Second pattern of Lego robot">
+<img src="./images/fristPatternUnderConstruction.jpg" width="48%" alt="First pattern of Lego robot"><br/>
+First approach to embed the card movement servo<br/>
+<img src="./images/firstapproachServo.jpg" width="48%" alt="Second pattern of Lego robot"><br/>
 ### New pattern because the card movement servo didn't fit the requirements
-<img src="./images/secondPattern2.jpg" width="48%" alt="Second pattern of Lego robot other perspective">
-Used a 360° servo with a wheel this time
-<img src="./images/secondPattern.jpg" width="48%" alt="Second pattern of Lego robot">
+<img src="./images/secondPattern2.jpg" width="48%" alt="Second pattern of Lego robot other perspective"><br/>
+Used a 360° servo with a wheel this time<br/>
+<img src="./images/secondPattern.jpg" width="48%" alt="Second pattern of Lego robot"><br/>
 
 # Log book
 Protocol for progress and reminder for new wiki entries.
