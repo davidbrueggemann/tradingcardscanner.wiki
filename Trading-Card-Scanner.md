@@ -42,12 +42,15 @@ The pictures will be used to find the cards name via Optical character recogniti
 `pip install Pillow`
 * install git for script access
 `sudo apt-get install git`
+## AWS on Rasp Pi
 * install boto3 to python for uploading files to AWS via python
 `python -m pip install boto3`
-* Create ~/.aws/credentials own raspberry with your credential like 
+* Create ~/.aws/credentials own raspberry with your credential from https://console.aws.amazon.com/iam/home?region=eu-central-1#/security_credentials like 
 `[default]
 aws_access_key_id=XXXXXXXXXXXXXX
 aws_secret_access_key=YYYYYYYYYYYYYYYYYYYYYYYYYYY`
+## AWS
+*TBD
 
 ## Breadboard
 TBD
@@ -55,7 +58,7 @@ TBD
 
 # Scripts
 * [Test](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/servotest.py)
-
+* [Test](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/awsupload.py)
 
 # Lego robot patterns
 ### Lego robot under construction
