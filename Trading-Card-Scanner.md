@@ -72,6 +72,8 @@ First approach to embed the card movement servo<br/>
 Used a 360° servo with a wheel this time<br/>
 <img src="./images/secondPattern.jpg" width="48%" alt="Second pattern of Lego robot"><br/>
 
+# Good to know section
+* Pi Camera has a [manual focus](https://projects.raspberrypi.org/en/projects/infrared-bird-box/6)
 # Log book
 Protocol for progress and reminder for new wiki entries.
 
