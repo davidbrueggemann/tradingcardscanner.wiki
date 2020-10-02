@@ -78,13 +78,13 @@ First approach to embed the card movement servo<br/>
 <img src="./images/secondPattern2.jpg" width="48%" alt="Second pattern of Lego robot other perspective"><br/>
 Used a 360° servo with a wheel this time<br/>
 <img src="./images/secondPattern.jpg" width="48%" alt="Second pattern of Lego robot"><br/>
-pattern optimized
+pattern optimized<br/>
 <img src="./images/secondPatternOptimized.jpg" width="48%" alt="Second pattern of Lego robot optimized"><br/>
-Close look to card movement servo
+Close look to card movement servo<br/>
 <img src="./images/servoCardMovementClose.jpg" width="48%" alt="Close look to card movement servo"><br/>
-Camera front
+Camera front<br/>
 <img src="./images/cameraFront.jpg" width="48%" alt="Camera front"><br/>
-Camera back
+Camera back<br/>
 <img src="./images/cameraBack.jpg" width="48%" alt="Camera back"><br/>
 
 # Good to know section
