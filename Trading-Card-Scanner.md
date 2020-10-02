@@ -50,7 +50,8 @@ The pictures will be used to find the cards name via Optical character recogniti
 aws_access_key_id=XXXXXXXXXXXXXX
 aws_secret_access_key=YYYYYYYYYYYYYYYYYYYYYYYYYYY`
 ## AWS
-*TBD
+
+* [Examples for text detection ](https://docs.aws.amazon.com/rekognition/latest/dg/text-detecting-text-procedure.html)
 
 ## Breadboard
 TBD
