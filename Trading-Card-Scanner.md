@@ -61,6 +61,11 @@ TBD
 * [Test](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/servotest.py)
 * [Test](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/awsupload.py)
 
+Card falls after text rekognition
+<img src="./images/cardFallsAfterScan.GIF" width="48%" alt="Card falls after text rekognition"><br/>
+First success for text rekognition
+<img src="./images/firstSuccessTextReg.png" width="48%" alt="First success for text rekognition"><br/>
+
 # Lego robot patterns
 ### Lego robot under construction
 <img src="./images/theBeginning2.jpg" width="48%" alt="Lego robot under construction with more progress"><br/>
@@ -72,6 +77,14 @@ First approach to embed the card movement servo<br/>
 <img src="./images/secondPattern2.jpg" width="48%" alt="Second pattern of Lego robot other perspective"><br/>
 Used a 360° servo with a wheel this time<br/>
 <img src="./images/secondPattern.jpg" width="48%" alt="Second pattern of Lego robot"><br/>
+pattern optimized
+<img src="./images/secondPatternOptimized.jpg" width="48%" alt="Second pattern of Lego robot optimized"><br/>
+Close look to card movement servo
+<img src="./images/servoCardMovementClose.jpg" width="48%" alt="Close look to card movement servo"><br/>
+Camera front
+<img src="./images/cameraFront.jpg" width="48%" alt="Camera front"><br/>
+Camera back
+<img src="./images/cameraBack.jpg" width="48%" alt="Camera back"><br/>
 
 # Good to know section
 * Pi Camera has a [manual focus](https://projects.raspberrypi.org/en/projects/infrared-bird-box/6)
