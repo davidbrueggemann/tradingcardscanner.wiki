@@ -56,14 +56,14 @@ Protocol for progress and reminder for new wiki entries.
 
 ## 23.09.2020
 * Setup raspberry pi zero
-** fail: camera cable is not compatible with pi zero (ordered a compatible one which is also cheaper 🎉)
+> fail: camera cable is not compatible with pi zero (ordered a compatible one which is also cheaper 🎉)
 * first build of robot using lego
-** fail: used servo for the card movement was only able to rotate 180° but needed 360°
-** the card stopper and release servo works like a charm
+> fail: used servo for the card movement was only able to rotate 180° but needed 360°
+> the card stopper and release servo works like a charm
 * currently using test cards until its save (or at least saver 😜 )
 
 ## 30.09.2020
 * update robot pattern with new servo for card movement
 * install new pi zero camera hard and software
-** problem picture properties must be optimated 
-** fail: camera cable not correctly plugged in 
+> problem picture properties must be optimated 
+> fail: camera cable not correctly plugged in 
