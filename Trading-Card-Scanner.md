@@ -35,9 +35,18 @@ TBD
 # Scripts
 TBD
 
-# Lego robot pattern
-TBD
-<img src="./images/IMG_0925.jpg" width="48%" alt="Bridge">
+# Lego robot patterns
+### Lego robot under construction
+<img src="./images/theBeginning.jpg" width="48%" alt="Lego robot under construction">
+<img src="./images/theBeginning2.jpg" width="48%" alt="Lego robot under construction with more progress">
+### First pattern of Lego robot
+<img src="./images/fristPatternUnderConstruction.jpg" width="48%" alt="First pattern of Lego robot">
+First approach to embed the card movement servo
+<img src="./images/firstapproachServo.jpg" width="48%" alt="Second pattern of Lego robot">
+### New pattern because the card movement servo didn't fit the requirements
+<img src="./images/secondPattern2.jpg" width="48%" alt="Second pattern of Lego robot other perspective">
+Used a 360° servo with a wheel this time
+<img src="./images/secondPattern.jpg" width="48%" alt="Second pattern of Lego robot">
 
 # Log book
 Protocol for progress and reminder for new wiki entries.
