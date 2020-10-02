@@ -49,7 +49,7 @@ TBD
 
 
 # Scripts
-TBD
+[Servo and Camera Test ](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/servotest.py)
 
 # Lego robot patterns
 ### Lego robot under construction
