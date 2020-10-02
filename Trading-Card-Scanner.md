@@ -58,12 +58,13 @@ TBD
 
 
 # Scripts
-* [Test](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/servotest.py)
-* [Test](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/awsupload.py)
+* [servotest.py](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/servotest.py)
+* [awsupload.py](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/awsupload.py)
+* [awsdetecttext.py](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/awsdetecttext.py)
 
-Card falls after text rekognition
-<img src="./images/cardFallsAfterScan.GIF" width="48%" alt="Card falls after text rekognition"><br/>
-First success for text rekognition
+Card falls after text rekognition (no gif animation yet)<br/>
+![](./images/cardFallsAfterScan.GIF)<br/>
+First success for text rekognition<br/>
 <img src="./images/firstSuccessTextReg.png" width="48%" alt="First success for text rekognition"><br/>
 
 # Lego robot patterns
