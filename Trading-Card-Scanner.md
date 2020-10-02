@@ -44,14 +44,18 @@ The pictures will be used to find the cards name via Optical character recogniti
 `sudo apt-get install git`
 * install boto3 to python for uploading files to AWS via python
 `python -m pip install boto3`
-
+* Create ~/.aws/credentials own raspberry with your credential like 
+`[default]
+aws_access_key_id=XXXXXXXXXXXXXX
+aws_secret_access_key=YYYYYYYYYYYYYYYYYYYYYYYYYYY`
 
 ## Breadboard
 TBD
 
 
 # Scripts
-[Servo and Camera Test ](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/servotest.py)
+* [Test](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/servotest.py)
+
 
 # Lego robot patterns
 ### Lego robot under construction
