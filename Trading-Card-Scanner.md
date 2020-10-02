@@ -99,3 +99,4 @@ Protocol for progress and reminder for new wiki entries.
 * setup git repo and write Wiki page
 * add servo test script to git repo
 * add aws upload script to git repo
+* experimenting with camera focus
