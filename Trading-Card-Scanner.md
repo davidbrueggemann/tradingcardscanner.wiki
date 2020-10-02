@@ -37,7 +37,6 @@ TBD
 
 # Lego robot patterns
 ### Lego robot under construction
-<img src="./images/theBeginning.JPG" width="48%" alt="Lego robot under construction"><br/>
 <img src="./images/theBeginning2.jpg" width="48%" alt="Lego robot under construction with more progress"><br/>
 ### First pattern of Lego robot
 <img src="./images/fristPatternUnderConstruction.jpg" width="48%" alt="First pattern of Lego robot"><br/>
