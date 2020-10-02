@@ -42,6 +42,8 @@ The pictures will be used to find the cards name via Optical character recogniti
 `pip install Pillow`
 * install git for script access
 `sudo apt-get install git`
+* install boto3 to python for uploading files to AWS via python
+`python -m pip install boto3`
 
 
 ## Breadboard
@@ -87,3 +89,4 @@ Protocol for progress and reminder for new wiki entries.
 ## 02.10.2020
 * setup git repo and write Wiki page
 * add servo test script to git repo
+* add aws upload script to git repo
