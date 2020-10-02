@@ -15,6 +15,7 @@ The pictures will be used to find the cards name via Optical character recogniti
 * micro SD card >=16GB
 ** Adapter to write on SD card
 * Pi Zero Camera
+* micro USB charger 
 * Breadboard 
 * Jumper cables
 * Breadboard Power adapter module 5V
@@ -31,7 +32,18 @@ The pictures will be used to find the cards name via Optical character recogniti
 
 # Setup
 ## Raspberry Pi
+* Download and install [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) to the micro SD card. Use the lite version of the Raspberry OS if you want to use the raspberry remotely only.
+* Create an empty SSH file in resulting boot partition on the SD card to enable the SSH remote access
+* Create a [wpa_supplicant.conf](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) in boot partition
+* Update System and install pip for Python which is necessary to install additionally Python packages <br/>
+`sudo apt-get update`<br/>
+`sudo apt-get install python-pip`<br/>
+* install Pillow for python using pip <br/>
+`pip install Pillow`
+
+## Breadboard
 TBD
+
 
 # Scripts
 TBD
