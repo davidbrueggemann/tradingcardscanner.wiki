@@ -80,3 +80,6 @@ Protocol for progress and reminder for new wiki entries.
 * install new pi zero camera hard and software
 > problem picture properties must be optimated 
 > fail: camera cable not correctly plugged in 
+
+## 02.10.2020
+* setup git repo and write Wiki page
