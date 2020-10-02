@@ -40,6 +40,9 @@ The pictures will be used to find the cards name via Optical character recogniti
 `sudo apt-get install python-pip`<br/>
 * install Pillow for python using pip <br/>
 `pip install Pillow`
+* install git for script access
+`sudo apt-get install git`
+
 
 ## Breadboard
 TBD
@@ -83,3 +86,4 @@ Protocol for progress and reminder for new wiki entries.
 
 ## 02.10.2020
 * setup git repo and write Wiki page
+* add servo test script to git repo
