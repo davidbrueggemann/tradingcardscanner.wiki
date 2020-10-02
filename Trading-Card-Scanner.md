@@ -1,12 +1,13 @@
-# Introduction
-TBD
+# Introduction and motivation
+[Magic the Gathering](https://en.wikipedia.org/wiki/Magic:_The_Gathering) is one of the oldest, biggest and well-known trading card games. It exists since 1993.<br/> Currently there are over 20000 unique cards available and every year many cards are added and reprinted in [Base/Core Sets](https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_sets#Base/core_set_editions), [Expansion Sets](https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_sets#Expansion_sets), and [others](https://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_sets#Other_sets). <br/> Some cards could become very expensive, because of power in game in certain game formats or because of rareness.<br/> 
+Personally, I have several cards in my inventory. In case I ordered new cards to extend the inventory or upgrade my decks, I needed to inventory the cards manually to check the price and keep my inventory list up to date. I wanted to automate this.
 
-## Motivation
-The motivation for this project is this video: [YouTube](https://www.youtube.com/watch?v=L8qgvaLiFcc).
+## Idea
+I got the pattern and idea for this project from this video: [YouTube](https://www.youtube.com/watch?v=L8qgvaLiFcc).
 
 # Requirement
 The main goal with this project is to build a [Lego](https://en.wikipedia.org/wiki/Lego) robot which is controlled via [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi) and several servos (no lego mindstorm or something like that).<br/>
-The robot will sequently take pictures of a bulk of trading cards and discard the card after the picture. The used camera will be a special PI camera. In this project I focused on [Magic the Gathering](https://en.wikipedia.org/wiki/Magic:_The_Gathering) as trading card franchise.<br/>
+The robot will sequently take pictures of a bulk of trading cards and discard the card after the picture. The used camera will be a special PI camera. In this project I focused on Magic the Gathering as trading card franchise.<br/>
 The pictures will be used to find the cards name via Optical character recognition ([OCR](https://en.wikipedia.org/wiki/Optical_character_recognition)). The resulting list can be used to lookup prices of cards for instance or just saved as an inventory. 
 
 # Hardware
