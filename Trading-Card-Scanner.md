@@ -86,6 +86,8 @@ Camera front<br/>
 <img src="./images/cameraFront.jpg" width="48%" alt="Camera front"><br/>
 Camera back<br/>
 <img src="./images/cameraBack.jpg" width="48%" alt="Camera back"><br/>
+<br/>
+<br/>
 
 # Good to know section
 * Pi Camera has a [manual focus](https://projects.raspberrypi.org/en/projects/infrared-bird-box/6)
@@ -115,3 +117,9 @@ Protocol for progress and reminder for new wiki entries.
 * add servo test script to git repo
 * add aws upload script to git repo
 * experimenting with camera focus
+
+## 07.10.2020
+* add second wheel for card movement
+* optimize card flow while movement with lego bumper
+* implement second wheel in python
+* add pictures for docu
