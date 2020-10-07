@@ -62,7 +62,7 @@ TBD
 * [awsupload.py](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/awsupload.py)
 * [awsdetecttext.py](https://github.com/davidbrueggemann/tradingcardscanner/blob/main/awsdetecttext.py)
 
-Card falls after text rekognition (no gif animation yet)<br/>
+Card falls after text rekognition (may you need to wait for a short time to see the animation)<br/>
 ![](./images/cardFallsAfterScan.GIF)<br/>
 First success for text rekognition<br/>
 <img src="./images/firstSuccessTextReg.png" width="48%" alt="First success for text rekognition"><br/>
@@ -86,8 +86,15 @@ Camera front<br/>
 <img src="./images/cameraFront.jpg" width="48%" alt="Camera front"><br/>
 Camera back<br/>
 <img src="./images/cameraBack.jpg" width="48%" alt="Camera back"><br/>
-<br/>
-<br/>
+Lego Bumpers for card stopper to improve card flow<br/>
+<img src="./images/cardStopperWithBumpers.jpg" width="48%" alt="Lego Bumpers for card stopper"><br/>
+Second wheel for card movement<br/>
+<img src="./images/newSecondServo.jpg" width="48%" alt="Second wheel for card movement"><br/>
+Card falls after text rekognition<br/>
+![](./images/cardMovementTwoWheels.GIF)<br/>
+Additional cable management for second wheel<br/>
+<img src="./images/newCableFlowForServos.jpg" width="48%" alt="Cable management second wheel"><br/>
+
 
 # Good to know section
 * Pi Camera has a [manual focus](https://projects.raspberrypi.org/en/projects/infrared-bird-box/6)
