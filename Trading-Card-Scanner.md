@@ -95,6 +95,15 @@ Card falls after text rekognition<br/>
 Additional cable management for second wheel<br/>
 <img src="./images/newCableFlowForServos.jpg" width="48%" alt="Cable management second wheel"><br/>
 
+New Card flow for piles (not optimised yet)<br/>
+![](./images/pileCardFlow.GIF)<br/>
+New Lego pattern for card movement robot to handle pile of cards<br/>
+<img src="./images/firstScanningWithPile.jpg" width="48%" alt="New Lego pattern for card movement robot"><br/>
+Card separator which should prevent to drop more than one card<br/>
+<img src="./images/cardSeparator.jpg" width="48%" alt="Card separator"><br/>
+Complete pattern after update of card movement robot to handle pile of cards<br/>
+<img src="./images/newLayoutForPile.jpg" width="48%" alt="New overall Lego pattern for card movement robot"><br/>
+
 
 # Good to know section
 * Pi Camera has a [manual focus](https://projects.raspberrypi.org/en/projects/infrared-bird-box/6)
@@ -130,3 +139,8 @@ Protocol for progress and reminder for new wiki entries.
 * optimize card flow while movement with lego bumper
 * implement second wheel in python
 * add pictures for docu
+
+## 16.10.2020
+* separate picture and camera handling in python script
+* redesign lego pattern for card movement robot
+* now possible (but not optimal) to scan a pile of cards 
