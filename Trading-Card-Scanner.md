@@ -96,7 +96,7 @@ Additional cable management for second wheel<br/>
 <img src="./images/newCableFlowForServos.jpg" width="48%" alt="Cable management second wheel"><br/>
 
 New Card flow for piles (not optimised yet)<br/>
-![](./images/pileCardFlow.GIF)<br/>
+![](./images/pileCardFlow.gif)<br/>
 New Lego pattern for card movement robot to handle pile of cards<br/>
 <img src="./images/firstScanningWithPile.jpg" width="48%" alt="New Lego pattern for card movement robot"><br/>
 Card separator which should prevent to drop more than one card<br/>
