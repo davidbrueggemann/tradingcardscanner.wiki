@@ -53,6 +53,10 @@ aws_secret_access_key=YYYYYYYYYYYYYYYYYYYYYYYYYYY`
 
 * [Examples for text detection ](https://docs.aws.amazon.com/rekognition/latest/dg/text-detecting-text-procedure.html)
 
+## Camera 
+<img src="./images/optimizedCameraSetting.png" width="48%" alt="Optimized Camera setting validated with mpeg Stream"><br/>
+<img src="./images/optimizedCameraSettingWithCard.png" width="48%" alt="Optimized Camera setting (with Card) validated with mpeg Stream"><br/>
+
 ## Breadboard
 TBD
 
