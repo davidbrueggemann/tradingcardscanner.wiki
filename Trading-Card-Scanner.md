@@ -144,3 +144,11 @@ Protocol for progress and reminder for new wiki entries.
 * separate picture and camera handling in python script
 * redesign lego pattern for card movement robot
 * now possible (but not optimal) to scan a pile of cards 
+
+## 6.11.2020
+* optimise camera setting using https://github.com/jacksonliam/mjpg-streamer to stream the cam to laptop
+* add text file creation
+* add parameters for main to disable AWS upload and camera usage
+* add card pile count and control flow using the count
+* rename main 
+* improve stability
