@@ -42,6 +42,13 @@ The pictures will be used to find the cards name via Optical character recogniti
 `pip install Pillow`
 * install git for script access
 `sudo apt-get install git`
+* IN CASE OF Python3
+`sudo apt-get install python3-dev python3-rpi.gpio`
+`sudo -H python3.7 -m pip uninstall numpy&&sudo apt purge python3-numpy&&sudo -H python3.7 -m pip install --upgrade pip&&sudo -H python3.7 -m pip install numpy`
+`sudo -H apt install python3-picamera`
+`sudo apt install libwebp6 libtiff5 libjbig0 liblcms2-2 libwebpmux3 libopenjp2-7 libzstd1 libwebpdemux2`
+`sudo apt-get install libatlas-base-dev`
+
 ## AWS on Rasp Pi
 * install boto3 to python for uploading files to AWS via python
 `python -m pip install boto3`
@@ -156,3 +163,7 @@ Protocol for progress and reminder for new wiki entries.
 * add card pile count and control flow using the count
 * rename main 
 * improve stability
+
+## 20.11.2020
+* add Python 3 support
+* add motion detection via camera
